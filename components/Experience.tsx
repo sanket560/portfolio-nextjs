@@ -1,7 +1,8 @@
-import React from 'react'
-import { Button } from './ui/moving-border'
-import { workExperience } from '@/data'
-import Image from 'next/image'
+
+import { workExperience } from '@/data';
+import ExperienceDescription from './ExperienceDescription';
+import { Button } from './ui/moving-border';
+import Image from 'next/image';
 
 const Experience = () => {
   return (
@@ -15,7 +16,7 @@ const Experience = () => {
           <span className="w-24 h-[2px] bg-[#1a1443]"></span>
         </div>
       </div>
-      <div className="w-full mt-12 flex flex-wrap justify-center items-center gap-10">
+      <div className="w-full mt-12 space-y-4">
         {workExperience.map((card) => (
           <Button
             key={card.id}
@@ -26,25 +27,28 @@ const Experience = () => {
               backgroundColor:
                 "linear-gradient(90deg, rgba(4,7,29,1) 0%, rgba(12,14,35,1) 100%)",
               borderRadius: `calc(1.75rem* 0.96)`,
+              width: '100%',
+              minWidth: '100%',
+              maxWidth: '100%'
             }}
-            className="flex-1 text-black dark:text-white border-neutral-200 dark:border-slate-800"
+            className="w-full text-black dark:text-white border-neutral-200 dark:border-slate-800"
           >
-            <div className="flex md:w-[600px] md:h-72 lg:flex-row flex-col lg:items-center p-3 py-6 md:p-5 lg:p-10 gap-2">
+            <div className="flex w-full flex-col p-3 py-6 md:p-5 lg:p-10 gap-2">
               <Image
                 src={card.img}
                 alt={card.img}
                 className="lg:w-32 md:w-20 w-32"
               />
-              <div className="lg:ms-5 space-y-2">
-                <h1 className="text-start text-xl md:text-2xl font-bold">
-                  {card.title}
-                </h1>
-                <p className="text-start text-base text-white-100 md:text-lg">
-                  {card.company} | {card.date}
-                </p>
-                <p className="text-white-100 text-justify font-semibold">
-                  {card.desc}
-                </p>
+              <div className="space-y-2">
+                <div className="flex flex-col md:flex-row md:justify-between md:items-center">
+                  <h1 className="text-start text-xl md:text-2xl font-bold">
+                    {card.title}
+                  </h1>
+                  <p className="text-start text-base text-white-100 md:text-lg">
+                    {card.company} | {card.date}
+                  </p>
+                </div>
+                <ExperienceDescription desc={card.desc} />
               </div>
             </div>
           </Button>

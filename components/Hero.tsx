@@ -1,7 +1,7 @@
 "use client";
 import React, { useState } from "react";
 import { Spotlight } from "./ui/Spotlight";
-import profilepic from "../Images/pofilepic.png";
+import profilepic from "../Images/profilepic.png";
 import Image from "next/image";
 import { TextGenerateEffect } from "./ui/text-generate-effect";
 import MagicButton from "./ui/MagicButton";
@@ -31,7 +31,7 @@ const Hero = () => {
           </p>
           <TextGenerateEffect
             className="uppercase tracking-widest text-lg md:text-xl text-blue-100 "
-            words="Software Engineer - Intern @ Syngenta | Ex - Frontend Developer - Intern @ Fyoocher | React.js | Next.js | JavaScript | TypeScript | Playwright (testing) | MERN Stack | Ex-President @ RSD Club, VU | VU'25 | JSCOE'22"
+            words="Software Engineer @ Syngenta | React & Next.js | Config-Driven UI & Scalable Web Interfaces | Platform Engineering"
           />
         </div>
         <div className="max-w-[89vw] flex items-center md:max-w-3xl lg:max-w-[70vw]">

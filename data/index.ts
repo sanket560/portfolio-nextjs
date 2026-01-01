@@ -1,27 +1,24 @@
 import vu from "../Images/vu.png";
 import jsp from "../Images/jsp.jpeg";
-import hhs from "../Images/hhs.jpg";
 import echobazar from "../Images/echobazar.png";
 import vishwaevents from "../Images/vishwaevents.png";
 import film from "../Images/film.png";
-import react from '../Images/re.svg';
-import express from '../Images/express.svg';
-import node from '../Images/nodejs.svg';
-import mongodb from '../Images/mongodb.svg';
-import nextjs from '../Images/next.svg';
-import tailwind from '../Images/tail.svg';
-import stripe from '../Images/stripe.svg';
-import redux from '../Images/redux.svg';
-import exp1 from '../Images/exp1.svg'
-import syngenta from '../Images/syngenta.svg'
-import vuLogo from '../Images/vu.jpeg'
-import exp2 from '../Images/exp2.svg'
+import react from '../Images/svg/re.svg';
+import express from '../Images/svg/express.svg';
+import node from '../Images/svg/nodejs.svg';
+import mongodb from '../Images/svg/mongodb.svg';
+import nextjs from '../Images/svg/next.svg';
+import tailwind from '../Images/svg/tail.svg';
+import stripe from '../Images/svg/stripe.svg';
+import redux from '../Images/svg/redux.svg';
+import syngenta from '../Images/svg/syngenta.svg'
+import conqt from "../Images/Conqt.png";
 
 type NavItem = {
-  name: string
-  link: string
-  icon?: string 
-}
+  name: string;
+  link: string;
+  icon: string;
+};
 
 export const navItems: NavItem[] = [
   { name: "Home", link: "#home", icon: "home" },
@@ -79,40 +76,22 @@ export const projects = [
 export const workExperience = [
   {
     id: 1,
-    title: "Software Engineer - Intern",
-    company : "Syngenta",
-    desc: "Currently working on the Cropwise Planting project, specifically focusing on Zone Management. Responsible for improving UI/UX, optimizing performance, developing new features, and writing test cases to ensure application reliability and robustness. Enhancing system performance to provide a seamless user experience in large-scale agricultural planning.",
+    title: "Software Engineer",
+    company: "Syngenta",
+    desc: `Cropwise Planting (Jan 2025 - Jul 2025)\n\nFixed 100+ UI defects and delivered hotfixes in collaboration with design teams\n- Converted TIFF-based NDVI data into interactive Canvas visualizations\n- Improved zone & field management UX with enhanced tooltips\n- Added Playwright E2E tests for new UI components\n\nInsights Engine (Aug 2025 - Present)\n\nIE Hub\n- Built UI for testing and validating ML models\n- Integrated backend APIs for model execution and result visualization\n- Upgraded Ant Design v4 → v5 and resolved all breaking changes\n- Supported backend team during AWS ECR migration\n\nCropwise Open Platform (COP)\n- Built a fully responsive public website from scratch\n- Implemented AWS SES + S3 for contact data processing\n- Added Amplitude analytics and Cookiebot for tracking & compliance\n- Secured forms using Google reCAPTCHA v3\n- Integrated SonarCloud and Jest for quality and testing`,
     className: "md:col-span-2",
     img: syngenta,
-    date : 'Jan 2025 - Present'
+    date: "Jan 2025 - Present",
   },
   {
     id: 2,
-    title: "Full Stack Developer - Freelancer",
-    company : "Visionary Matrix",
-    desc: "Designed the complete system architecture using Figma, followed by meticulous development in Next.js. Implemented custom forms integrated with RESTful APIs and facilitated client-specific report requests, enhancing user engagement and functionality.",
-    className: "md:col-span-2",
-    img: exp1,
-    date : 'Jan 2024 - May 2024'
-  },
-  {
-    id: 3,
     title: "Frontend Developer - Intern",
-    company : "Fyoocher",
-    desc: "Worked on a project using React.js and RESTful APIs, contributing to three projects that enhanced user experience and optimized data handling. Ensured responsiveness across devices, improving accessibility and usability for a wider audience. Collaborated with cross-functional teams to gather requirements and implement features.",
-    className: "md:col-span-2", 
-    img: exp2,
-    date : 'Jun 2024 - Dec 2024'
+    company: "Fyoocher",
+    desc: "Developed responsive user interfaces across 3 B2C projects using React.js and REST APIs, improving mobile load speed by 28%. Integrated backend APIs and improved data handling workflows, reducing UI latency by 30%. Spearheaded accessibility enhancements, aligning product interfaces with WCAG standards to support inclusive design.",
+    className: "md:col-span-2",
+    img: conqt,
+    date: "Jun 2024 - Dec 2024",
   },
-  {
-    id: 4,
-    title: "Guest Lecture on Git & Github",
-    company : "Vishwakarma University",
-    desc: "Instructed students on version control concepts, emphasizing its importance in collaborative projects. Provided hands-on training in Git, covering installation, configuration, and fundamental commands and operations. Guided students in using GitHub for collaboration, including account setup and workflows involving pull requests and branches.",
-    className: "md:col-span-2", 
-    img: vuLogo,
-    date : '1 Jan 2024'
-  }
 ];
 
 export const skillsData = [

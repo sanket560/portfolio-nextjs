@@ -10,13 +10,21 @@ const transport = nodemailer.createTransport({
     pass: SMTP_PASSWORD,
   },
 });
+
 export async function POST(req) {
   try {
     const body = await req.json();
     const { name, email, message } = body;
 
+    if (!name || !email || !message) {
+      return NextResponse.json(
+        { message: "All fields are required." },
+        { status: 400 }
+      );
+    }
+
     const mail = await transport.sendMail({
-      from: email,
+      from: process.env.SMTP_EMAIL,
       to: process.env.SMTP_EMAIL,
       replyTo: email,
       subject: `Message from ${name}`,
@@ -25,7 +33,7 @@ export async function POST(req) {
 
     return NextResponse.json({ message: "Message Sent Successfully" });
   } catch (error) {
-    console.error(error);
+    console.error("Contact API error:", error);
     return NextResponse.json({ message: "Error sending email" }, { status: 500 });
   }
 }
