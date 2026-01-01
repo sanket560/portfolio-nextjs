@@ -1,9 +1,8 @@
 import MagicButton from "./ui/MagicButton";
-import github from "../Images/skills/github.svg";
 import whitegithub from "../Images/skills/white-github.svg";
-import linkedin from "../Images/linkedin.svg";
+import linkedin from "../Images/svg/linkedin.svg";
 import Image from "next/image";
-import footerimg from "../Images/footer-grid.svg";
+import footerimg from "../Images/svg/footer-grid.svg";
 import { GoRepoForked } from "react-icons/go";
 import Link from "next/link";
 
