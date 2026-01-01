@@ -40,7 +40,7 @@ const Experience = () => {
                 className="lg:w-32 md:w-20 w-32"
               />
               <div className="space-y-2">
-                <div className="flex justify-between items-center">
+                <div className="flex flex-col md:flex-row md:justify-between md:items-center">
                   <h1 className="text-start text-xl md:text-2xl font-bold">
                     {card.title}
                   </h1>
